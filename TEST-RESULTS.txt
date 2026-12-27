@@ -1,0 +1,17 @@
+VALIDATION RESULTS
+
+Build: GCC C11, -Wall -Wextra -Wpedantic -Werror -O2
+Result: PASS, no warnings.
+
+Integration test: test.ps1
+Result: PASS.
+Verified: first-run admin creation, student/staff creation, role logins,
+incorrect-password rejection, database reload across launches, partial fee
+payments, overpayment rejection, missing student handling, marks range checks,
+backlog counts, salary calculations, duplicate salary rejection, month-specific
+expense totals, student ID propagation, archive/login block, and restoration.
+
+Scope: automated console integration tests on Windows. Cross-platform compilation,
+concurrent access, interrupted filesystem operations, and manually corrupted
+numeric fields were not tested. This is a classroom prototype, not a production
+student information system.

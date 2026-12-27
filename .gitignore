@@ -53,3 +53,11 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Local application records and credentials
+*.db
+*.db.bak
+*.db.tmp
+
+# Include the runnable classroom demo
+!college.exe
